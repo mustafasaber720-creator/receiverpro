@@ -624,7 +624,13 @@
    "sha256": "1e2ee8bc94bfcb019ee19b5a54339b7e092a332cd50bba273c242025aa1f6bff",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%28%28%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%89%20%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%80%D9%89%20%D8%A8%D8%A7%D9%84%D9%85%D9%81%D8%B6%D9%84%D8%A7%D8%AA%29%29.rar",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "en"
+   ],
+   "religion": "muslim",
+   "favourites": true,
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-de763737d6c8-0b82dec8",
@@ -643,7 +649,13 @@
    "sha256": "0b82dec838fba850c0c2cb180034b0127ee3be223da50f4a03122c6f5db1b58c",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%28%28%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%89%20%D9%85%D8%B3%D9%8A%D8%AD%D9%89%20%D8%A8%D8%A7%D9%84%D9%85%D9%81%D8%B6%D9%84%D8%A7%D8%AA%29%29.rar",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "en"
+   ],
+   "religion": "christian",
+   "favourites": true,
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-64f206771594-dc0481f9",
@@ -662,7 +674,13 @@
    "sha256": "dc0481f96d486b80f3f5d5c34ec682a5212dd367c31f2dbd1d158989d919cc6f",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%28%28%D8%B9%D8%B1%D8%A8%D9%80%D9%89%20%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%80%D9%80%D9%80%D9%89%20%D8%A8%D8%A7%D9%84%D9%85%D9%81%D8%B6%D9%84%D8%A7%D8%AA%29%29.rar",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "muslim",
+   "favourites": true,
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-0809ab1822de-a94a1ab5",
@@ -681,7 +699,13 @@
    "sha256": "a94a1ab5021ace1f4ee96b3cde9c36c92c45dd60e50279e5afb4f70d78f170ac",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%28%28%D8%B9%D8%B1%D8%A8%D9%80%D9%89%20%D9%85%D8%B3%D9%8A%D8%AD%D9%80%D9%80%D9%80%D9%89%20%D8%A8%D8%A7%D9%84%D9%85%D9%81%D8%B6%D9%84%D8%A7%D8%AA%29%29.rar",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "christian",
+   "favourites": true,
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-1052eadca283-c4100ce5",
@@ -700,7 +724,13 @@
    "sha256": "c4100ce503eaaaaf9b5475d18713ce9c2f2851744d83ec9a28e7bf220680144c",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/DK%20%20%20AR%20%20%20ENG%20KARAS.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar",
+    "en"
+   ],
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-2a40cc446eef-edaa4520",
@@ -719,7 +749,13 @@
    "sha256": "edaa4520af04124be112636b85d9e27362291267c99f270a890f2d88c75c6f1c",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/DK%20%20%20AR%20%20%20ENG%20MOSLM.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar",
+    "en"
+   ],
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-3daa071ee331-7e882601",
@@ -738,7 +774,12 @@
    "sha256": "7e88260135e2b34f9186ae96efa7b7a21b9ea0c92d59a8ab2b278b80057cd157",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/DK_%D8%B9%D8%B1%D8%A8%D9%89%20%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-13117b644675-03d84333",
@@ -757,7 +798,12 @@
    "sha256": "03d843330e82d944d60c9cae161429b0d4e233f3f076741011bdeade464f7847",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/DK_%D8%B9%D8%B1%D8%A8%D9%89%20%D9%85%D8%B3%D9%8A%D8%AD%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-16beab65e46d-a283f696",
@@ -833,7 +879,13 @@
    "sha256": "1e4983c4c4ea7d88d5f33691f8aea4f8c8c7a31d587f5ccdd2433837f9035ca0",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%D8%A5%D8%B3%D9%80%D9%80%D9%80%D9%84%D8%A7%D9%85%D9%89%20%D9%85%D8%AA%D8%AD%D9%80%D9%80%D9%80%D9%80%D8%B1%D9%83%20DK%D8%B9%D8%B1%D8%A8%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%89%20%281526012%29.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "muslim",
+   "dish": "motor",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-fa4e58ddeebe-70867503",
@@ -852,7 +904,13 @@
    "sha256": "708675037a38acf0bfabefa1342e4a11cae2b5b4179d849771b37339ee712d08",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%D8%A5%D8%B3%D9%80%D9%80%D9%80%D9%84%D8%A7%D9%85%D9%89%20%D9%85%D8%AA%D8%AD%D9%80%D9%80%D9%80%D9%80%D9%80%D8%B1%D9%83%20DK%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D8%B2%D9%89%20%281526013%29.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "en"
+   ],
+   "religion": "muslim",
+   "dish": "motor",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-0baee64823f7-c50d9157",
@@ -872,7 +930,13 @@
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%D8%A5%D8%B3%D9%80%D9%80%D9%80%D9%84%D8%A7%D9%85%D9%89%20%D9%86%D8%A7%D9%8A%D9%84%20%D8%B3%D8%A7%D8%AA%20DK%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D8%B2%D9%89%20%281526009%29.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
    "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
-   "satelliteId": "s-x"
+   "satelliteId": "s-x",
+   "languages": [
+    "en"
+   ],
+   "religion": "muslim",
+   "satelliteHint": "nilesat",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-811f347b62fc-2454b595",
@@ -892,7 +956,13 @@
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%D8%A5%D8%B3%D9%80%D9%80%D9%80%D9%84%D8%A7%D9%85%D9%89%20%D9%86%D8%A7%D9%8A%D9%84%20%D8%B3%D8%A7%D8%AA%20DK%D8%B9%D8%B1%D8%A8%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%89%20%281526008%29.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
    "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
-   "satelliteId": "s-x"
+   "satelliteId": "s-x",
+   "languages": [
+    "ar"
+   ],
+   "religion": "muslim",
+   "satelliteHint": "nilesat",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-1abbff933235-3c16c653",
@@ -911,7 +981,9 @@
    "sha256": "3c16c6535f74bee8c1981fe42b5e803122ebe0c5fc520a78cd8d3741c2564792",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%89%20%D8%AF%D8%A7%D9%83%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-bd59179d5f30-1e05be4d",
@@ -930,7 +1002,9 @@
    "sha256": "1e05be4d512a15a4cea6e533a60ebfd72b44cd07578229d670ea786842754356",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%89%20%D8%AF%D8%A7%D9%83%D9%89%20%D9%85%D9%82%D8%B3%D9%85%20%D8%A8%D8%A7%D9%82%D8%A7%D8%AA.rar",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-5da1b977f721-d7915c0d",
@@ -1006,7 +1080,13 @@
    "sha256": "6b4c75b9ad2ecf676baf2d55da0ddea7d0eb6539382ca88f52fa811915be142f",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%D9%85%D8%B3%D9%8A%D8%AD%D9%80%D9%80%D9%80%D9%80%D9%89%20%D9%85%D8%AA%D8%AD%D9%80%D9%80%D9%80%D8%B1%D9%83DK%20%D8%B9%D8%B1%D8%A8%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%89%20%281526014%29.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "christian",
+   "dish": "motor",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-3c69f37bc6ea-2a3ab527",
@@ -1025,7 +1105,13 @@
    "sha256": "2a3ab527482564bcab00720ebbd8f498d1d1794026a37873159e50c9a6c72f72",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%D9%85%D8%B3%D9%8A%D8%AD%D9%80%D9%80%D9%80%D9%80%D9%89%20%D9%85%D8%AA%D8%AD%D9%80%D9%80%D9%80%D9%80%D8%B1%D9%83DK%20%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D8%B2%D9%89%20%281526015%29.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "en"
+   ],
+   "religion": "christian",
+   "dish": "motor",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-c8a94c2f707e-f405307f",
@@ -1045,7 +1131,13 @@
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%D9%85%D8%B3%D9%8A%D8%AD%D9%80%D9%80%D9%80%D9%80%D9%89%20%D9%86%D8%A7%D9%8A%D9%84%20%D8%B3%D8%A7%D8%AADK%20%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D8%B2%D9%89%20%281526011%29.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
    "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
-   "satelliteId": "s-x"
+   "satelliteId": "s-x",
+   "languages": [
+    "en"
+   ],
+   "religion": "christian",
+   "satelliteHint": "nilesat",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-b44064cd91a5-3429b421",
@@ -1065,7 +1157,13 @@
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%D9%85%D8%B3%D9%8A%D8%AD%D9%80%D9%80%D9%80%D9%80%D9%89%20%D9%86%D8%A7%D9%8A%D9%84%20%D8%B3%D8%A7%D8%AADK%20%D8%B9%D8%B1%D8%A8%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%89%20%281526010%29.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
    "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
-   "satelliteId": "s-x"
+   "satelliteId": "s-x",
+   "languages": [
+    "ar"
+   ],
+   "religion": "christian",
+   "satelliteHint": "nilesat",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-36a962cb416f-841c8c3e",
@@ -1084,7 +1182,9 @@
    "sha256": "841c8c3e09a869ecf750ac18d221066728491c5513ca90edb12adb0c0708d9e1",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%D9%85%D8%B3%D9%8A%D8%AD%D9%89%20%D8%AF%D8%A7%D9%83%D9%89%20%D9%85%D9%82%D8%B3%D9%85%20%D8%A8%D8%A7%D9%82%D8%A7%D8%AA.rar",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-44646ac86d0a-27e9f5ef",
@@ -1103,7 +1203,9 @@
    "sha256": "27e9f5ef32ebd29f2de794f36ec25cfda65154d14d8bb0222c0738c2c84dad40",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%D9%85%D8%B3%D9%8A%D8%AD%D9%8A%20%D8%AF%D8%A7%D9%83%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-e8c1d86d70fb-8ccb3b78",
@@ -1121,7 +1223,12 @@
    "sha256": "8ccb3b782d002d95552ababa2833f9b5bc9dd41a6c2865166c656058db0628f2",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%28SPHE%201506G%29%D8%A5%D8%B3%D9%80%D9%80%D9%84%D8%A7%D9%85%D9%80%D9%89%20%D8%B9%D8%B1%D8%A8%D9%80%D9%80%D9%80%D9%80%D9%80%D9%89.rar",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-83553e82497c-ed40339e",
@@ -1139,7 +1246,12 @@
    "sha256": "ed40339e29bb292ef50cf63c0cd4bb9544ca8b80cbe010378badefbd80098a9a",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%28SPHE%201506G%29%D8%A5%D8%B3%D9%80%D9%80%D9%84%D8%A7%D9%85%D9%89%20%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D9%80%D9%80%D8%B2%D9%89.rar",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "en"
+   ],
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-b2ab76977bd0-8f3620fe",
@@ -1157,7 +1269,12 @@
    "sha256": "8f3620fee77b77ebc7411d0823c80e72b2b46f35e52fb69ba178300b7197a790",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%28SPHE%201506G%29%D9%85%D8%B3%D9%8A%D8%AD%D9%80%D9%80%D9%80%D9%89%20%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D9%80%D9%80%D8%B2%D9%89.rar",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "en"
+   ],
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-7d5b0f08c09d-b2de095e",
@@ -1175,7 +1292,12 @@
    "sha256": "b2de095e018940be026fa73089b7ba8d51fa4ab856c3bbd1ce120d7848552eb0",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%28SPHE%201506G%29%D9%85%D8%B3%D9%8A%D8%AD%D9%80%D9%80%D9%80%D9%89%20%D8%B9%D8%B1%D8%A8%D9%80%D9%80%D9%80%D9%80%D9%80%D9%89.rar",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-4111b6776e7a-1b0106b6",
@@ -1261,7 +1383,9 @@
    "sha256": "79cfca8da12e3305f4c70e5a7086c0d367cd547caaf120e120a22090706823c7",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/GOTO%20AND%20LM%20%D9%85%D8%B3%D9%84%D9%85.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-8d014077512d-89617d74",
@@ -1278,7 +1402,9 @@
    "sha256": "89617d748fd4c839bdd6d4b1ea429964846f2c7f2e316f4fbbff9c48fd83d86f",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/GOTO%20AND%20LM%20%D9%85%D8%B3%D9%8A%D8%AD%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-e7f49f31d8a2-983f6c42",
@@ -1363,7 +1489,12 @@
    "sha256": "f4730b73560d96cd45a8dc4e1edaea2d4f21a7a0839b72534211d504b999177a",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/PUB_V2_%D8%B9%D8%B1%D8%A8%D9%89%20%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%89%20.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-1457222864aa-076147cc",
@@ -1380,7 +1511,12 @@
    "sha256": "076147ccc3ea185bd92c4a494ec617dd713c2bd3eeb8dc685ead585ac6a65291",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/PUB_V2_%D8%B9%D8%B1%D8%A8%D9%89%20%D9%85%D8%B3%D9%8A%D8%AD%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-0c11a45f1582-97d56e1f",
@@ -1449,7 +1585,12 @@
    "sha256": "3a201d864a17b99e41a41424472d42df7e49297c74db786dad042632f27719cb",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/STAR%20NET%20X5_%20%D8%B9%D8%B1%D8%A8%D9%89%20%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-3e910130a2f4-07a82c2e",
@@ -1466,7 +1607,12 @@
    "sha256": "07a82c2eba8d829e675c0873656afab8804bff5e7119ce74459773f8320f91d8",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/STAR%20NET%20X5_%20%D8%B9%D8%B1%D8%A8%D9%89%20%D9%85%D8%B3%D9%8A%D8%AD%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-2ff161449024-e328449f",
@@ -1587,7 +1733,12 @@
    "sha256": "4c998a63628f6f7375ebcd0ca0bde484e6490978c6075debf3fe0446bf7b197a",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/db%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%20%D9%85%D8%B3%D9%84%D9%85%20.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "en"
+   ],
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-357cec1a0323-a75fe16b",
@@ -1604,7 +1755,12 @@
    "sha256": "a75fe16b93732ecd5cf583bf434cef46e50fd35d383e8a8948baa7f6c3ddcf63",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/db%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%20%D9%85%D8%B3%D9%8A%D8%AD%D9%8A%20.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "en"
+   ],
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-4ef607e10a54-aba9a44f",
@@ -1621,7 +1777,12 @@
    "sha256": "aba9a44f994aeae6e6ebfde3e15e3b261b817c6007ad28fc02ce525ad985b137",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/db%D8%B9%D8%B1%D8%A8%D9%8A%20%D9%85%D8%B3%D9%84%D9%85%20%20%281526335%29.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-ea1db9443765-13e1e8b9",
@@ -1638,7 +1799,12 @@
    "sha256": "13e1e8b996de18e26da22863b6634911bc383b7500b7b1fff00e29499caadfde",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/db%D8%B9%D8%B1%D8%A8%D9%8A%20%D9%85%D8%B3%D9%8A%D8%AD%D9%8A%20.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-1bf6fdcff62c-a5657139",
@@ -1740,7 +1906,9 @@
    "sha256": "13fd21f297db03d35d64354887a0e42e72da745d4b91b52d6598a6e7ac5319a1",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A3%D8%AC%D9%86%D8%A8%D9%8A%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20%2890%25%20V2%29%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-ade23eaf9dbc-d8f3135e",
@@ -1757,7 +1925,9 @@
    "sha256": "d8f3135eb63ca526420754e5b530a1a13961d95c725dc38b0a3124114d4476a0",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A3%D8%AC%D9%86%D8%A8%D9%8A%20%D9%85%D8%B3%D9%8A%D8%AD%D9%8A%2890%25%20V1%29%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-531abbc89752-6097be46",
@@ -1774,7 +1944,13 @@
    "sha256": "6097be464c0af2c26f82ec6dab9e72ac52083634414492cc0a92a09e74838a9d",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D9%80%D9%80%D9%80%D9%80%D8%B2%D9%89%20%D9%85%D8%AA%D8%AD%D9%80%D9%80%D9%80%D9%80%D8%B1%D9%83%20%28LED1_64%20%29%D9%85%D8%B3%D9%8A%D8%AD%D9%80%D9%80%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "en"
+   ],
+   "religion": "christian",
+   "dish": "motor",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-78b3712b3f4d-d553e447",
@@ -1792,7 +1968,13 @@
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D9%80%D9%80%D9%80%D9%80%D8%B2%D9%89%20%D9%86%D8%A7%D9%8A%D9%84%20%D8%B3%D8%A7%D8%AA%20%28LED1_64%20%29%D9%85%D8%B3%D9%8A%D8%AD%D9%80%D9%80%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
    "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
-   "satelliteId": "s-x"
+   "satelliteId": "s-x",
+   "languages": [
+    "en"
+   ],
+   "religion": "christian",
+   "satelliteHint": "nilesat",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-9c2a4f28649f-e28b7155",
@@ -1809,7 +1991,13 @@
    "sha256": "e28b715539494f4582ac9d534ec6d790e6d1189152f94104e12ad144deed02ba",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D8%B2%D9%89%20%D9%85%D8%AA%D8%AD%D9%80%D9%80%D9%80%D9%80%D8%B1%D9%83%28LED1_64%20%29%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%80%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "en"
+   ],
+   "religion": "muslim",
+   "dish": "motor",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-8cf295b34a8b-7c5dc913",
@@ -1827,7 +2015,13 @@
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D8%B2%D9%89%20%D9%86%D8%A7%D9%8A%D9%84%20%D8%B3%D8%A7%D8%AA%28LED1_64%20%29%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%80%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
    "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
-   "satelliteId": "s-x"
+   "satelliteId": "s-x",
+   "languages": [
+    "en"
+   ],
+   "religion": "muslim",
+   "satelliteHint": "nilesat",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-d3fd734bf81c-8dfd9cea",
@@ -1844,7 +2038,9 @@
    "sha256": "8dfd9cea22cd2266e0d8557b8d9245cb6b86ac8176ea1c379eec1b8894b02d9f",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%89%20%D9%86%D8%A7%D9%8A%D9%84.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-2431990e976b-19206b95",
@@ -1878,7 +2074,12 @@
    "sha256": "e0d4993ee09ea4303952f590768697433fe452720808e08476bf05b49342c1e1",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D9%80%D8%B2%D9%89%20%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%80%D9%80%D9%80%D9%80%D9%89%20%281521749%29.rar",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "en"
+   ],
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-4378001628d0-e58ec735",
@@ -1895,7 +2096,12 @@
    "sha256": "e58ec735d4031f406d23610b713d15aca176eeff21b5133d8c43155b6b158451",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D9%80%D9%80%D8%B2%D9%89%20%D9%85%D8%B3%D9%8A%D8%AD%D9%80%D9%80%D9%80%D9%89%20%281521750%29.rar",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "en"
+   ],
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-7cb52077a67f-a6e1f798",
@@ -1912,7 +2118,9 @@
    "sha256": "a6e1f798768b6499e34626e7379db4d2edeac29fce2159cc0b780a5dac8f6803",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A8%D8%A7%D9%88%D8%B1%20%D8%B3%D8%AA%D8%A7%D8%B1%20%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%88%20%D8%A7%D9%84%D8%A7%D8%B2%D8%B1%D9%82%20%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%8A.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-943a14ea53df-8f5ff08e",
@@ -1929,7 +2137,9 @@
    "sha256": "8f5ff08ebfb87d5a7779d15bfb2042c685132396f414089dab9d01b007f9417b",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A8%D8%A7%D9%88%D8%B1%20%D8%B3%D8%AA%D8%A7%D8%B1%20%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%88%20%D8%A7%D9%84%D8%A7%D8%B2%D8%B1%D9%82%20%D9%85%D8%B3%D9%8A%D8%AD%D9%8A.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-a5be86264cf1-9c69c1a0",
@@ -2015,7 +2225,13 @@
    "sha256": "ff37225e9300191ca8500d0180b631bed8914ae8bf79b7d2ea408aceaa5610a3",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%B9%D8%B1%D8%A8%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%89%20%D9%85%D8%AA%D8%AD%D9%80%D9%80%D9%80%D9%80%D8%B1%D9%83%20%28LED1_64%20%29%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%80%D9%80%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "muslim",
+   "dish": "motor",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-c51f2347f1df-e12d58a2",
@@ -2032,7 +2248,13 @@
    "sha256": "e12d58a2a5716d0793a6e0d59304d3eb3c3b16169024c355566567ef5d72e581",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%B9%D8%B1%D8%A8%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%89%20%D9%85%D8%AA%D8%AD%D9%80%D9%80%D9%80%D9%80%D8%B1%D9%83%20%28LED1_64%20%29%D9%85%D8%B3%D9%8A%D8%AD%D9%80%D9%80%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "christian",
+   "dish": "motor",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-3ae71f26b92d-6e8680a6",
@@ -2050,7 +2272,13 @@
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%B9%D8%B1%D8%A8%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%89%20%D9%86%D8%A7%D9%8A%D9%84%20%D8%B3%D8%A7%D8%AA%20%28LED1_64%20%29%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%80%D9%80%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
    "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
-   "satelliteId": "s-x"
+   "satelliteId": "s-x",
+   "languages": [
+    "ar"
+   ],
+   "religion": "muslim",
+   "satelliteHint": "nilesat",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-85eee57a0f50-d77e9451",
@@ -2068,7 +2296,13 @@
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%B9%D8%B1%D8%A8%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%89%20%D9%86%D8%A7%D9%8A%D9%84%20%D8%B3%D8%A7%D8%AA%20%28LED1_64%20%29%D9%85%D8%B3%D9%8A%D8%AD%D9%80%D9%80%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
    "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
-   "satelliteId": "s-x"
+   "satelliteId": "s-x",
+   "languages": [
+    "ar"
+   ],
+   "religion": "christian",
+   "satelliteHint": "nilesat",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-cbd2e21ed44f-7f8bf22d",
@@ -2085,7 +2319,12 @@
    "sha256": "7f8bf22df0b3b9fd88050d6aff1d9255a597977ba380217ab35b03cc5602e748",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%B9%D8%B1%D8%A8%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%89%20%D9%85%D8%B3%D9%8A%D8%AD%D9%80%D9%80%D9%80%D9%89.rar",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-eee6f7dae855-22a5da67",
@@ -2102,7 +2341,12 @@
    "sha256": "22a5da674f94b283ed8c08ca46cce749ead7e522ab7d55dc0ebe730cd99e0e1d",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%B9%D8%B1%D8%A8%D9%80%D9%80%D9%80%D9%80%D9%80%D9%89%20%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%80%D9%80%D9%80%D9%89.rar",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-335f17e48ad0-068311c8",
@@ -2136,7 +2380,9 @@
    "sha256": "eb82f24d40dcfa3e5d974b1338a8236f93df82a3bd5f40dc02b6225ae4b2c7b2",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D9%86%D8%A7%D9%8A%D9%84%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%89%20%D9%81%D8%A7%D9%86%D9%84%D8%A7.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-353e5b4da68e-39eb7081",
@@ -2172,7 +2418,13 @@
    "sha256": "4c0a65d2195169c51fc6adf355b18eab8f5ca92392531724cf5895f9822adbb8",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/vanilla/%28%28%D8%B9%D8%B1%D8%A8%D9%89%20%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%80%D9%80%D9%80%D9%80%D9%89%20%D8%A8%D8%A7%D9%84%D9%85%D9%81%D8%B6%D9%84%D8%A7%D8%AA%29%29%20V1.rar",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "muslim",
+   "favourites": true,
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-4408b9230650-0c273ad8",
@@ -2191,7 +2443,13 @@
    "sha256": "0c273ad860af563650f13c06a7ea39308bddae25bfe641123eb6b5fd9f47a9c6",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/vanilla/%28%28%D8%B9%D8%B1%D8%A8%D9%89%20%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%80%D9%80%D9%80%D9%80%D9%89%20%D8%A8%D8%A7%D9%84%D9%85%D9%81%D8%B6%D9%84%D8%A7%D8%AA%29%29%20V2.rar",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "muslim",
+   "favourites": true,
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-de455fa54934-f17efad0",
@@ -2210,7 +2468,13 @@
    "sha256": "f17efad04ae009df14e2e787aac018e9484769001eb38686d7dc142f17628a9a",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/vanilla/%28%28%D8%B9%D8%B1%D8%A8%D9%89%20%D9%85%D8%B3%D9%8A%D8%AD%D9%80%D9%80%D9%80%D9%80%D9%89%20%D8%A8%D8%A7%D9%84%D9%85%D9%81%D8%B6%D9%84%D8%A7%D8%AA%29%29%20V1.rar",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "christian",
+   "favourites": true,
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-b8f2dd97557a-97b68bda",
@@ -2229,7 +2493,13 @@
    "sha256": "97b68bdabe46e55d69eb04de1e2c641c452e1568ffe66a8cba4257fd07ef0793",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/vanilla/%28%28%D8%B9%D8%B1%D8%A8%D9%89%20%D9%85%D8%B3%D9%8A%D8%AD%D9%80%D9%80%D9%80%D9%80%D9%89%20%D8%A8%D8%A7%D9%84%D9%85%D9%81%D8%B6%D9%84%D8%A7%D8%AA%29%29%20V2.rar",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "christian",
+   "favourites": true,
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-5fe14457b3f0-f4fae6b6",
@@ -2248,7 +2518,9 @@
    "sha256": "f4fae6b606e456ae84d701e0e912f365e7bcb26ad6f1e1d1c29eccf599a948be",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/vanilla/HSP_V1%20%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%80%D9%80%D9%80%D9%8A.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-e84dfd16cd6c-be01411a",
@@ -2267,7 +2539,9 @@
    "sha256": "be01411a1787bd1dede18ebd689b5d5c1bca3fb2cfcf62278d268a008fc86bea",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/vanilla/HSP_V1%20%D9%85%D8%B3%D9%8A%D8%AD%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-4c6befbbaa5a-464bfebc",
@@ -2286,7 +2560,12 @@
    "sha256": "464bfebc2b2770ca31c9d92e6a27890f24ad228c1db150784c67df8072b34eb0",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/vanilla/HSP_V1_%D8%B9%D8%B1%D8%A8%D9%89%20%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-5c76d5f3654a-b7e5c7e4",
@@ -2305,7 +2584,12 @@
    "sha256": "b7e5c7e4612f92a4e4ad48af828c74626bfad847119cba0f3a2fc3647a4842f3",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/vanilla/HSP_V1_%D8%B9%D8%B1%D8%A8%D9%89%20%D9%85%D8%B3%D9%8A%D8%AD%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-b782d6a7b7dc-e03b8654",
@@ -2324,7 +2608,9 @@
    "sha256": "e03b86547688e23a9679d2077e36585ffb8017905237dc20b06ca4b6427b0452",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/vanilla/HSP_V2%20%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%80%D9%80%D9%80%D9%8A.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-030c1d475526-c1c110de",
@@ -2343,7 +2629,9 @@
    "sha256": "c1c110de4dd2a54a3600f8f224924182afaf6c7638d3da18426daddf67ccd6ab",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/vanilla/HSP_V2%20%D9%85%D8%B3%D9%8A%D8%AD%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-64969bd2bb7d-5a7c92b8",
@@ -2362,7 +2650,12 @@
    "sha256": "5a7c92b854919f58967d9b93c0115f5958be2719123f867b3b7b7b8622cfc266",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/vanilla/HSP_V2_%D8%B9%D8%B1%D8%A8%D9%89%20%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-925bb3edf8cb-7692af73",
@@ -2381,7 +2674,12 @@
    "sha256": "7692af73d08f07e87d773089b837c30b7fccc92cd44e4110d8c8802acd6a5f43",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/vanilla/HSP_V2_%D8%B9%D8%B1%D8%A8%D9%89%20%D9%85%D8%B3%D9%8A%D8%AD%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-cf703fcd0c8f-6e1bc582",
@@ -2457,7 +2755,9 @@
    "sha256": "21eeaff6670880dd9ba0e7fe5188facd231b49efe3c18b8a84c7c61b26249008",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/vanilla/%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%8A.rar",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-21a3aa8090ea-ac46dff8",
@@ -2476,7 +2776,13 @@
    "sha256": "ac46dff8d966624332504becb0a8ef496f2b10b0815be1dffa6ed918325070ac",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/vanilla/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%89%20%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%89%20%D8%A8%D8%A7%D9%84%D9%85%D9%81%D8%B6%D9%84%D8%A7%D8%AA%20V1.rar",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "en"
+   ],
+   "religion": "muslim",
+   "favourites": true,
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-3ed933526983-d496b8ad",
@@ -2495,7 +2801,13 @@
    "sha256": "d496b8ad2fa3a2eed1053c5608a227ec1e45a96ce63ec35060995d4e25a82642",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/vanilla/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%89%20%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%89%20%D8%A8%D8%A7%D9%84%D9%85%D9%81%D8%B6%D9%84%D8%A7%D8%AA%20V2.rar",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "en"
+   ],
+   "religion": "muslim",
+   "favourites": true,
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-a15b1dae945f-471cb98c",
@@ -2514,7 +2826,13 @@
    "sha256": "471cb98c8c28aafea660d4938d1c7ba85e8a761e9cd42c01f04452c77b671492",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/vanilla/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%89%20%D9%85%D8%B3%D9%8A%D8%AD%D9%89%20%D8%A8%D8%A7%D9%84%D9%85%D9%81%D8%B6%D9%84%D8%A7%D8%AA%20V1.rar",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "en"
+   ],
+   "religion": "christian",
+   "favourites": true,
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-71e4cdb665a9-2ad711ba",
@@ -2533,7 +2851,13 @@
    "sha256": "2ad711baad64c37c2da1046ba5ee12656ac7c021d6802e0ff764fde065453019",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/vanilla/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%89%20%D9%85%D8%B3%D9%8A%D8%AD%D9%89%20%D8%A8%D8%A7%D9%84%D9%85%D9%81%D8%B6%D9%84%D8%A7%D8%AA%20V2.rar",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "en"
+   ],
+   "religion": "christian",
+   "favourites": true,
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-5515fc891e12-2328d66e",
@@ -2552,7 +2876,9 @@
    "sha256": "2328d66e0b6fa150e823084c955483afa6b372e3f94a9615c64383346e28e2c7",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/vanilla/%D9%81%D8%A7%D9%86%D9%8A%D9%84%D8%A7%20%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%80%D9%80%D9%85%20%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%8A.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-93b29dc5358e-f4b8b0f2",
@@ -2571,7 +2897,9 @@
    "sha256": "f4b8b0f262dc7a20e7db74f89cf3a746506853ba251e9267c43ec52bd741ca87",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/vanilla/%D9%81%D8%A7%D9%86%D9%8A%D9%84%D8%A7%20%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%20%D9%85%D8%B3%D9%8A%D8%AD%D9%8A.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-55ff2db0f34b-9c9046a4",
@@ -2590,7 +2918,9 @@
    "sha256": "9c9046a48e5e5be8da2827410a18d2a797bffc5e93b31f910d0bff5ecc2f5d5e",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/vanilla/%D9%85%D8%B3%D9%8A%D8%AD%D9%89.rar",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-b8167666d201-ff05ef8c",
@@ -2607,7 +2937,13 @@
    "sha256": "ff05ef8c9192136e4864687304894b1e81a79da78409c47a344e43eef44d6550",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%B9%D8%B1%D8%A8%D9%8A_%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A_%D9%85%D8%B3%D9%84%D9%85_%D8%AF%D8%A7%D9%83%D9%8A_%D8%B9%D8%A7%D8%AF%D9%8A.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar",
+    "en"
+   ],
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-b42331b43740-f56e40d4",
@@ -2624,7 +2960,13 @@
    "sha256": "f56e40d4231576f54461f781869de5cd5810915891a47cf89f76578b5d095c69",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%B9%D8%B1%D8%A8%D9%8A_%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A_%D9%85%D8%B3%D9%84%D9%85_%D8%AF%D8%A7%D9%83%D9%8A_%D9%85%D8%A7%D9%84%D8%AA%D9%8A%D8%B3%D8%AA%D8%B1%D9%8A%D9%85.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar",
+    "en"
+   ],
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-be3146cc8a26-477a2491",
@@ -2641,7 +2983,12 @@
    "sha256": "477a2491831c9dc65153868b157778d3e5b15f92cdb092b9e3411c9552352383",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%B9%D8%B1%D8%A8%D9%8A%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%28DK%29%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%281527318%29.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-1cea96e755cc-cf7a3820",
@@ -2658,7 +3005,12 @@
    "sha256": "cf7a3820881923b3070be63c770e64d864736db6170065aa044c37976338fcf4",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%B9%D8%B1%D8%A8%D9%8A%20%D9%85%D8%B3%D9%8A%D8%AD%D9%8A%28DK%29%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%281527319%29.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-89b50555a682-2fc61ec4",
@@ -2675,7 +3027,9 @@
    "sha256": "2fc61ec41a11dd55689d0dcccf06832309eea8e5806f24e32c27014a9dc2644c",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A3%D8%AC%D9%86%D8%A8%D9%8A%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%28DK%29%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%281527320%29.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-4a1758ae42d3-f10ea683",
@@ -2692,7 +3046,9 @@
    "sha256": "f10ea68300eb12075d1817246b369cff586947e770ac1f1f04dfc72b783099b8",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A3%D8%AC%D9%86%D8%A8%D9%8A%20%D9%85%D8%B3%D9%8A%D8%AD%D9%8A%28DK%29%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%281527321%29.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-328a19a95cff-5bb397fb",
@@ -2709,7 +3065,12 @@
    "sha256": "5bb397fb3e061d1aad76e19c4acf349e8d71ad5a2748310f17505728e51d74d2",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%B9%D8%B1%D8%A8%D9%8A%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20%2890%25%20V1%29%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%281527324%29.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-82e6610f30e6-cedf602c",
@@ -2726,7 +3087,12 @@
    "sha256": "cedf602c58e39cd3b49ddd4e20b5d55e8e35b9199212f27da5a1f0e16556085c",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%B9%D8%B1%D8%A8%D9%8A%20%D9%85%D8%B3%D9%8A%D8%AD%D9%8A%20%2890%25%20V1%29%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%281527325%29.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-43877b1e1ee8-df4b4d4d",
@@ -2743,7 +3109,9 @@
    "sha256": "df4b4d4d884b32236a9d2878d80e6173f300a5003a090732816953e63e6dfb84",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A3%D8%AC%D9%86%D8%A8%D9%8A%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20%2890%25%20V1%29%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%281527326%29.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-ee8ee9f0b113-d8f3135e",
@@ -2760,7 +3128,9 @@
    "sha256": "d8f3135eb63ca526420754e5b530a1a13961d95c725dc38b0a3124114d4476a0",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A3%D8%AC%D9%86%D8%A8%D9%8A%20%D9%85%D8%B3%D9%8A%D8%AD%D9%8A%20%2890%25%20V1%29%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-dfd1e706e104-4915049c",
@@ -2777,7 +3147,12 @@
    "sha256": "4915049c1465c684d6cb7fda04229c12d66aad969eaa81e43b222ca5e623e6b2",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%B9%D8%B1%D8%A8%D9%8A%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20%2890%25%20V2%29%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%281527328%29.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-35cc19b5f4b3-7b0c1833",
@@ -2794,7 +3169,12 @@
    "sha256": "7b0c1833e55b93046bbb3478359d93d7f3f70e5fbc7dc04870e18cc55fb69e30",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%B9%D8%B1%D8%A8%D9%8A%20%D9%85%D8%B3%D9%8A%D8%AD%D9%8A%20%2890%25%20V2%29%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%281527329%29.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-8860c9941a03-9d3c9dbb",
@@ -2811,7 +3191,9 @@
    "sha256": "9d3c9dbb07ae6e2b4f32f1c7fd1d5e986d79e41e359adf10cdc81c99ce18a177",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A3%D8%AD%D9%86%D8%A8%D9%8A%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20%2890%25%20V2%29%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-8c97226542a4-3121861e",
@@ -2828,7 +3210,9 @@
    "sha256": "3121861ea0f651084985849d12c5e2460f8106a44c1caf52989bfa489739920e",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%A3%D8%AC%D9%86%D8%A8%D9%8A%20%D9%85%D8%B3%D9%8A%D8%AD%D9%8A%20%2890%25%20V2%29%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%281527331%29.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-22eabaf292ff-df4b052a",
@@ -2848,7 +3232,12 @@
    "sha256": "df4b052a08258dd04497fef33b4982ba5bf7f3efbe429e6352ef312f4d621be3",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/qalb/%D8%B9%D8%B1%D8%A8%D9%8A%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20%281506C%29%D9%84%D9%84%D8%A7%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D8%AA%D9%89%20%D8%AA%D9%82%D9%84%D8%A8%20%D8%A7%D9%84%D9%84%D8%BA%D8%A9%20%281527332%29.rar",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-88303ae33c81-fb875194",
@@ -2868,7 +3257,12 @@
    "sha256": "fb875194a1349be4a324dace0b24ca5ea3e37f9c8569ae160785670b3e29f8fc",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/qalb/%D8%B9%D8%B1%D8%A8%D9%8A%20%D9%85%D8%B3%D9%8A%D8%AD%D9%8A%20%281506C%29%D9%84%D9%84%D8%A7%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D8%AA%D9%89%20%D8%AA%D9%82%D9%84%D8%A8%20%D8%A7%D9%84%D9%84%D8%BA%D8%A9%20%281527333%29.rar",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-991842d39d43-f66a0cd4",
@@ -2888,7 +3282,9 @@
    "sha256": "f66a0cd42d380b1b8c3838f1a65c49dc9078881ca9124aa41d8b6c0756f84472",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/qalb/%D8%A3%D8%AC%D9%86%D8%A8%D9%8A%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20%281506C%29%D9%84%D9%84%D8%A7%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D8%AA%D9%89%20%D8%AA%D9%82%D9%84%D8%A8%20%D8%A7%D9%84%D9%84%D8%BA%D8%A9%20%281527334%29.rar",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-6e181a8ee7a6-e446e455",
@@ -2908,7 +3304,9 @@
    "sha256": "e446e455b9bbdb870376e21db556b3f0e7d40d0d0764d081723a55b05f929a55",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/qalb/%D8%A3%D8%AC%D9%86%D8%A8%D9%8A%20%D9%85%D8%B3%D9%8A%D8%AD%D9%8A%20%281506C%29%D9%84%D9%84%D8%A7%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D8%AA%D9%89%20%D8%AA%D9%82%D9%84%D8%A8%20%D8%A7%D9%84%D9%84%D8%BA%D8%A9%20%281527335%29.rar",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-8407a056a815-685ffde5",
@@ -2925,7 +3323,12 @@
    "sha256": "685ffde57a482b37e41555bd53e07dea82fe80dd794d3b34abd09254f9f7baf8",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%281NET_1TH_LED1_64%29%D8%B9%D8%B1%D8%A8%D9%8A%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-f6cc1617aa07-aa56883d",
@@ -2942,7 +3345,12 @@
    "sha256": "aa56883d27ef4d7361955cbb75c942beb400d2d56e9b83732f807325a7e65408",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%281NET_1TH_LED1_64%29%D8%B9%D8%B1%D8%A8%D9%8A%20%D9%85%D8%B3%D9%8A%D8%AD%D9%8A.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-8af6ff18e346-49d9a63b",
@@ -2959,7 +3367,9 @@
    "sha256": "49d9a63b1a6ec3ad9f79b9bb6d63966f3b6871a69e15981872779db6dedb851f",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%281NET_1TH_LED1_64%29%D8%A3%D8%AC%D9%86%D8%A8%D9%8A%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-60c7f3b65e33-814582d1",
@@ -2976,7 +3386,9 @@
    "sha256": "814582d1bb4bbfd18bff7a121a8dfd715099d712f118df2dcc0232a99fab22f3",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%281NET_1TH_LED1_64%29%D8%A3%D8%AC%D9%86%D8%A8%D9%8A%20%D9%85%D8%B3%D9%8A%D8%AD%D9%8A.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-ea7cb739f7a3-a31bf6c0",
@@ -2993,7 +3405,9 @@
    "sha256": "a31bf6c0e695d25906c54e60501468564fb147bc4a5ae233729f02ddc354b0b9",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/GOTO%20AND%20LM%D9%85%D8%B3%D9%84%D9%85.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-2b1d2259d08c-42cae1eb",
@@ -3010,7 +3424,9 @@
    "sha256": "42cae1eb2c2afcebcddbcc0bab77cc9ae59c1ff9890f46a9bff8ae1bfc48674f",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/GOTO%20AND%20LM%D9%85%D8%B3%D9%8A%D8%AD%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-ed268497f9bb-760ea8e9",
@@ -3027,7 +3443,12 @@
    "sha256": "760ea8e9bfbf414f96209ee88d08e5aafca38f7bac5f910a37f6ab71e6e7b78b",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%281NET_1TH_LED1_256%29%D8%B9%D8%B1%D8%A8%D9%8A%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20%281527426%29.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-1b77fd44a3ba-021269ec",
@@ -3044,7 +3465,12 @@
    "sha256": "021269ecf12403a02c70021e3e6eb4f0a87cf9a0d611cffefac76e3f233c86f4",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%281NET_1TH_LED1_256%29%D8%B9%D8%B1%D8%A8%D9%8A%20%D9%85%D8%B3%D9%8A%D8%AD%D9%8A%20%281527427%29.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-b92511f688a1-d9a09ec3",
@@ -3061,7 +3487,9 @@
    "sha256": "d9a09ec3ea0a90f8492972dfc9c2275fb6fd0a493eb41c9493cc3ade30ef8dd2",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%281NET_1TH_LED1_256%29%D8%A3%D8%AC%D9%86%D8%A8%D9%8A%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%20%281527428%29.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-4e698891dbae-ddfa4fc0",
@@ -3078,7 +3506,9 @@
    "sha256": "ddfa4fc089f105bf5336b3a1c4288cee149c2c1f36ff45770fe1d02c010a0ae5",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%281NET_1TH_LED1_256%29%D8%A3%D8%AC%D9%86%D8%A8%D9%8A%20%D9%85%D8%B3%D9%8A%D8%AD%D9%8A%20%281527429%29.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-814e1cafdc1e-3ed2385a",
@@ -3097,7 +3527,9 @@
    "sha256": "3ed2385af61719f000f82e5391a44879d5874c40a85cf6f0bd88502d247f2ddf",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/vanilla/%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%D9%81%D8%A7%D9%86%D9%8A%D9%84%D8%A7%20%D9%85%D8%AA%D8%AD%D8%B1%D9%83%20%D8%A5%20%D8%B3%D9%84%D8%A7%D9%85%D9%89.rar",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "dish": "motor",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-978d55ce62bb-5776f024",
@@ -3116,7 +3548,10 @@
    "sha256": "5776f02426ed8a46812dbd3cd114f389a8e497b5436f65c7d17ca5a00dfb4689",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/vanilla/%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%D9%81%D8%A7%D9%86%D9%8A%D9%84%D8%A7%20%D9%85%D8%AA%D8%AD%D8%B1%D9%83%20%D9%85%D8%B3%D9%8A%D8%AD%D9%89.rar",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "christian",
+   "dish": "motor",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-bb055dd80f41-22c4495e",
@@ -3135,7 +3570,10 @@
    "sha256": "22c4495e63dbcaa03876dc8bbe1bcc4ad89b1b0a3e3f0c3318d21374a81501ea",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/vanilla/%D9%85%D8%AA%D8%AD%D8%B1%D9%83%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%89%20%D9%81%D8%A7%D9%86%D9%84%D8%A7.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "muslim",
+   "dish": "motor",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-941b81faa0fa-c530a6ce",
@@ -3154,7 +3592,9 @@
    "sha256": "c530a6ce6f15e80cf68d46bae71003ed98f4152b37d6d3b59705ba0248e075a4",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/vanilla/%D9%86%D8%A7%D9%8A%D9%84%20%D9%85%D8%B3%D9%8A%D8%AD%D9%89%20%D9%81%D8%A7%D9%86%D9%84%D8%A7.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-34ed972dc42b-a9a7d24e",
@@ -3173,7 +3613,10 @@
    "sha256": "a9a7d24e0f1d904ab185af042a0f62df94f42563a87cd6ad026b6131b3c50160",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/vanilla/%D9%85%D8%AA%D8%AD%D8%B1%D9%83%20%D9%85%D8%B3%D9%8A%D8%AD%D9%89%20%D9%81%D8%A7%D9%86%D9%84%D8%A7.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "christian",
+   "dish": "motor",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-22fbb993c411-ef002242",
@@ -3192,7 +3635,10 @@
    "sha256": "ef0022429739b2410d119619de46dd648eaab1c3003c9dfd0d281261c82b8fa6",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%D8%AF%D8%A7%D9%83%D9%89%20%D9%85%D8%AA%D8%AD%D8%B1%D9%83%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%89.rar",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "muslim",
+   "dish": "motor",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-4a223fcabf7b-caf6b843",
@@ -3211,7 +3657,10 @@
    "sha256": "caf6b8435daf723782351afa92bab6746feaf6c2a8056852e2a57369c7fb6448",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%D8%AF%D8%A7%D9%83%D9%89%20%D9%85%D8%AA%D8%AD%D8%B1%D9%83%20%D9%85%D8%B3%D9%8A%D8%AD%D9%89.rar",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "christian",
+   "dish": "motor",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-9cc8109837f0-62cbe260",
@@ -3230,7 +3679,9 @@
    "sha256": "62cbe2600e31b89553c439809ab398fe98d0412001e9d6b61e2d3384a3766ede",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%D9%86%D8%A7%D9%8A%D9%84%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%89%20%D8%AF%D8%A7%D9%83%D9%89%20%20.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-776bc292a074-72659b7c",
@@ -3249,7 +3700,10 @@
    "sha256": "72659b7ce1291a806e2fff9f885036c2dc82ac4378f6c40c87c1d5dc56135b00",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%D9%85%D8%AA%D8%AD%D8%B1%D9%83%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%89%20%D8%AF%D8%A7%D9%83%D9%89%20%20.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "muslim",
+   "dish": "motor",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-638523b975cb-0a17d39a",
@@ -3268,7 +3722,9 @@
    "sha256": "0a17d39aff1d176834a26c2679ab27bcf17061241278b9d7e437bfe00a736fb3",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%D9%86%D8%A7%D9%8A%D9%84%20%D9%85%D8%B3%D9%8A%D8%AD%D9%89%20%D8%AF%D8%A7%D9%83%D9%89%20.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-6b3f23ed385a-3bfb15bc",
@@ -3287,7 +3743,10 @@
    "sha256": "3bfb15bc51104d965da261f453a97b1d44a0bd5891d791a2268c802d63f9ed57",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%D9%85%D8%AA%D8%AD%D8%B1%D9%83%20%D9%85%D8%B3%D9%8A%D8%AD%D9%89%20%D8%AF%D8%A7%D9%83%D9%89%20%20.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "christian",
+   "dish": "motor",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-e62e1d9449aa-f9ebce61",
@@ -3306,7 +3765,9 @@
    "sha256": "f9ebce61e7104e285dc9700c9fca1a4d95da48f12aef7ea15a75e5b61ba611d2",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%D8%B5%D9%86%20%D8%A8%D9%84%D8%A7%D8%B5%20%D8%AF%D8%A7%D9%83%D9%89%20%D9%86%D8%A7%D9%8A%D9%84%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%89.rar",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-73dfdd55785a-75662371",
@@ -3325,7 +3786,10 @@
    "sha256": "75662371c4bec15d336f3cebc7590fb557af25ab53d42f03133f868a509049e1",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%D8%B5%D9%86%20%D8%A8%D9%84%D8%A7%D8%B5%20%D8%AF%D8%A7%D9%83%D9%89%20%D9%85%D8%AA%D8%AD%D8%B1%D9%83%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%89.rar",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "muslim",
+   "dish": "motor",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-2ac3ba51e94e-3efc1033",
@@ -3344,7 +3808,9 @@
    "sha256": "3efc1033694aa3e7839413ee90bc19579b643a85c637181c9731233ed02b5f10",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%D8%B5%D9%86%20%D8%A8%D9%84%D8%A7%D8%B5%20%D8%AF%D8%A7%D9%83%D9%89%20%D9%86%D8%A7%D9%8A%D9%84%20%D9%85%D8%B3%D9%8A%D8%AD%D9%89.rar",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-7435d04c2b9d-a76acaac",
@@ -3363,7 +3829,10 @@
    "sha256": "a76acaac8718e6685539885436609cc18ef4e6a23b0ad666febabb5fcb62844f",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%D8%B5%D9%86%20%D8%A8%D9%84%D8%A7%D8%B5%20%D8%AF%D8%A7%D9%83%D9%89%20%D9%85%D8%AA%D8%AD%D8%B1%D9%83%20%D9%85%D8%B3%D9%8A%D8%AD%D9%89.rar",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "christian",
+   "dish": "motor",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-f3ac2a6af29c-31563f64",
@@ -4018,7 +4487,12 @@
    "sha256": "482b536ab262ee38cb7080909c92c72201dea9a899240bc8a0e0ccf9c003a033",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%D8%B9%D8%B1%D8%A8%D9%89%20%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%89_20-12-2026.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-b2ad9f6d6c8c-2ba7c1a9",
@@ -4037,7 +4511,13 @@
    "sha256": "2ba7c1a995ad0b6f91334cedad950e4193d8204b733ee00d6c71fed54da44650",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/vanilla/%D8%A5%D8%B3%D9%80%D9%80%D9%80%D9%84%D8%A7%D9%85%D9%89%20%D9%86%D8%A7%D9%8A%D9%84%20%D8%B3%D9%80%D9%80%D8%A7%D8%AA%2090%25%D8%B9%D8%B1%D8%A8%D9%80%D9%80%D9%80%D9%80%D9%80%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "muslim",
+   "satelliteHint": "nilesat",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-dba47c54e8bd-58e40c4e",
@@ -4056,7 +4536,13 @@
    "sha256": "58e40c4ee9219cecf08e082f45961d4774dcbb451f3646c0d298c11aaeebb938",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/vanilla/%D8%A5%D8%B3%D9%80%D9%80%D9%80%D9%84%D8%A7%D9%85%D9%89%20%D9%86%D8%A7%D9%8A%D9%84%20%D8%B3%D9%80%D9%80%D8%A7%D8%AA%2090%25%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D9%80%D9%80%D8%B2%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "en"
+   ],
+   "religion": "muslim",
+   "satelliteHint": "nilesat",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-8686baa1b405-0afa4520",
@@ -4075,7 +4561,13 @@
    "sha256": "0afa45207e0bc4ab47163ec4c5a4c1b9ba7cd0d35b8e21bfa60b74a4c3b8c4c3",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/vanilla/%D9%85%D8%B3%D9%8A%D8%AD%D9%80%D9%80%D9%80%D9%89%20%D9%86%D8%A7%D9%8A%D9%84%20%D8%B3%D9%80%D9%80%D8%A7%D8%AA90%25%20%D8%B9%D8%B1%D8%A8%D9%80%D9%80%D9%80%D9%80%D9%80%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "christian",
+   "satelliteHint": "nilesat",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-929cc0212e31-fca54a3c",
@@ -4094,7 +4586,13 @@
    "sha256": "fca54a3c226cc0a2701f2c8457bd9124f46ae7c605d0a460f924b17e2b978618",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/vanilla/%D9%85%D8%B3%D9%8A%D8%AD%D9%80%D9%80%D9%80%D9%89%20%D9%86%D8%A7%D9%8A%D9%84%20%D8%B3%D9%80%D9%80%D8%A7%D8%AA90%25%20%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D9%80%D8%B2%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "en"
+   ],
+   "religion": "christian",
+   "satelliteHint": "nilesat",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-a3ebbaae2441-7b20d177",
@@ -4113,7 +4611,13 @@
    "sha256": "7b20d1773e014182a4e6ae746f2eff28062cce38a9de4c47066963c295065cb3",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/vanilla/%D8%A5%D8%B3%D9%80%D9%80%D9%80%D9%84%D8%A7%D9%85%D9%89%20%D9%85%D8%AA%D8%AD%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D8%B1%D9%83%2090%25%D8%B9%D8%B1%D8%A8%D9%80%D9%80%D9%80%D9%80%D9%80%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "muslim",
+   "dish": "motor",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-dac7a00774ef-b997f038",
@@ -4132,7 +4636,13 @@
    "sha256": "b997f0389a92acf1efe94505eb0ae3e004f04b9fe8063fb267a91c35451b051e",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/vanilla/%D8%A5%D8%B3%D9%80%D9%80%D9%80%D9%84%D8%A7%D9%85%D9%89%20%D9%85%D8%AA%D8%AD%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D8%B1%D9%83%2090%25%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D9%80%D9%80%D8%B2%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "en"
+   ],
+   "religion": "muslim",
+   "dish": "motor",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-04efde0bff12-01f33ebe",
@@ -4151,7 +4661,13 @@
    "sha256": "01f33ebe73436de15bd2b0d8617dbccbf5ad3144c541933e646ba4e4059dcd91",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/vanilla/%D9%85%D8%B3%D9%8A%D8%AD%D9%80%D9%80%D9%80%D9%80%D9%89%20%D9%85%D8%AA%D8%AD%D9%80%D9%80%D9%80%D9%80%D9%80%D8%B1%D9%8390%25%20%D8%B9%D8%B1%D8%A8%D9%80%D9%80%D9%80%D9%80%D9%80%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "christian",
+   "dish": "motor",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-0649abba9236-594a7faa",
@@ -4170,7 +4686,13 @@
    "sha256": "594a7faaafde22cb02f32ac9e66a6ae0592231b660ec9c9a7e49414f074ccaa6",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/vanilla/%D9%85%D8%B3%D9%8A%D8%AD%D9%80%D9%80%D9%80%D9%89%20%D9%85%D8%AA%D8%AD%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D8%B1%D9%8390%25%20%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D9%80%D8%B2%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "en"
+   ],
+   "religion": "christian",
+   "dish": "motor",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-1038751390b7-27551795",
@@ -4190,7 +4712,13 @@
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%D8%A5%D8%B3%D9%80%D9%80%D9%80%D9%84%D8%A7%D9%85%D9%89%20%D9%86%D8%A7%D9%8A%D9%84%20%D8%B3%D8%A7%D8%AA%20DK%D8%B9%D8%B1%D8%A8%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
    "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
-   "satelliteId": "s-x"
+   "satelliteId": "s-x",
+   "languages": [
+    "ar"
+   ],
+   "religion": "muslim",
+   "satelliteHint": "nilesat",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-c473a3494432-3af9cf2f",
@@ -4210,7 +4738,13 @@
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%D8%A5%D8%B3%D9%80%D9%80%D9%80%D9%84%D8%A7%D9%85%D9%89%20%D9%86%D8%A7%D9%8A%D9%84%20%D8%B3%D8%A7%D8%AA%20DK%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D8%B2%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
    "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
-   "satelliteId": "s-x"
+   "satelliteId": "s-x",
+   "languages": [
+    "en"
+   ],
+   "religion": "muslim",
+   "satelliteHint": "nilesat",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-1dfc5b06fad9-27a671f3",
@@ -4230,7 +4764,13 @@
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%D9%85%D8%B3%D9%8A%D8%AD%D9%80%D9%80%D9%80%D9%80%D9%89%20%D9%86%D8%A7%D9%8A%D9%84%20%D8%B3%D8%A7%D8%AADK%20%D8%B9%D8%B1%D8%A8%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
    "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
-   "satelliteId": "s-x"
+   "satelliteId": "s-x",
+   "languages": [
+    "ar"
+   ],
+   "religion": "christian",
+   "satelliteHint": "nilesat",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-70a8764e43e8-7b21b58b",
@@ -4250,7 +4790,13 @@
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%D9%85%D8%B3%D9%8A%D8%AD%D9%80%D9%80%D9%80%D9%80%D9%89%20%D9%86%D8%A7%D9%8A%D9%84%20%D8%B3%D8%A7%D8%AADK%20%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D8%B2%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
    "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
-   "satelliteId": "s-x"
+   "satelliteId": "s-x",
+   "languages": [
+    "en"
+   ],
+   "religion": "christian",
+   "satelliteHint": "nilesat",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-5071e96addc1-d4de2704",
@@ -4269,7 +4815,13 @@
    "sha256": "d4de2704165f60455bd6834cb6f5af23044719eb5dbf2a29b34d801cbef1a356",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%D8%A5%D8%B3%D9%80%D9%80%D9%80%D9%84%D8%A7%D9%85%D9%89%20%D9%85%D8%AA%D8%AD%D9%80%D9%80%D9%80%D9%80%D8%B1%D9%83%20DK%D8%B9%D8%B1%D8%A8%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "muslim",
+   "dish": "motor",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-bc29a647618b-c0be8109",
@@ -4288,7 +4840,13 @@
    "sha256": "c0be81090ccf10407a483a4ac915f2a87e28a5d942faf3d99e541df8386650f9",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%D8%A5%D8%B3%D9%80%D9%80%D9%80%D9%84%D8%A7%D9%85%D9%89%20%D9%85%D8%AA%D8%AD%D9%80%D9%80%D9%80%D9%80%D9%80%D8%B1%D9%83%20DK%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D8%B2%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "en"
+   ],
+   "religion": "muslim",
+   "dish": "motor",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-5fb9c94f07c9-482c6292",
@@ -4307,7 +4865,13 @@
    "sha256": "482c6292620e886f82810c758697b38c26506e57dc63f1136e665d8becf83afc",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%D9%85%D8%B3%D9%8A%D8%AD%D9%80%D9%80%D9%80%D9%80%D9%89%20%D9%85%D8%AA%D8%AD%D9%80%D9%80%D9%80%D8%B1%D9%83DK%20%D8%B9%D8%B1%D8%A8%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "religion": "christian",
+   "dish": "motor",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-d0fdf1b9eae8-9ebf4789",
@@ -4326,7 +4890,13 @@
    "sha256": "9ebf4789a317462cf26155952e4a257b594fc55f4d240b0144d468d523651f1a",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%D9%85%D8%B3%D9%8A%D8%AD%D9%80%D9%80%D9%80%D9%80%D9%89%20%D9%85%D8%AA%D8%AD%D9%80%D9%80%D9%80%D9%80%D8%B1%D9%83DK%20%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D9%80%D8%B2%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "en"
+   ],
+   "religion": "christian",
+   "dish": "motor",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-796854e21e38-811da15a",
@@ -4364,7 +4934,9 @@
    "sha256": "5d8e0f945215f81c1e274bb15e5162111e17ae5323afb06061d34ab1b91cae24",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%D8%AF%D8%A7%D9%83%D9%89%20%D9%86%D8%A7%D9%8A%D9%84%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%89.rar",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-89b52ac4baac-12834a6e",
@@ -4383,7 +4955,9 @@
    "sha256": "12834a6ec236a066759d686b09b0e57832c55d5aa2ef1de65cfbe2ce37ec6ac0",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%D8%AF%D8%A7%D9%83%D9%89%20%D9%86%D8%A7%D9%8A%D9%84%20%D9%85%D8%B3%D9%8A%D8%AD%D9%89.rar",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-e8c7c18f25ad-5613de4a",
@@ -4402,7 +4976,9 @@
    "sha256": "5613de4a37117e310aa4e1552d798a4d7f73fcd6ffacc279070ba3c83adf1c45",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%D9%86%D8%A7%D9%8A%D9%84%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%89%20%D8%AF%D8%A7%D9%83%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-a948eec74e86-039bd831",
@@ -4421,7 +4997,9 @@
    "sha256": "039bd83102118015c3701b10ae2acf360f9919e0d9d05acc6ab74f4c15f2a784",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/daqi/%D9%86%D8%A7%D9%8A%D9%84%20%D9%85%D8%B3%D9%8A%D8%AD%D9%89%20%D8%AF%D8%A7%D9%83%D9%89.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-fcc4adc40d7b-a4aabcad",
@@ -4440,7 +5018,9 @@
    "sha256": "a4aabcad0acb23f45075af96a3ff2f68bc5360ad2ae81667ac3a00e63b8ae4da",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/vanilla/%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%D9%81%D8%A7%D9%86%D9%8A%D9%84%D8%A7%20%D9%86%D8%A7%D9%8A%D9%84%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%89.rar",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-507a0beb3b80-780ba841",
@@ -4459,7 +5039,9 @@
    "sha256": "780ba8419aca593651c801c0a69305759b7c470ce6eeebbc375633a6a85d675a",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/vanilla/%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%D9%81%D8%A7%D9%86%D9%8A%D9%84%D8%A7%20%D9%86%D8%A7%D9%8A%D9%84%20%D9%85%D8%B3%D9%8A%D8%AD%D9%89.rar",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-eee3051ad04a-3abd2869",
@@ -4478,7 +5060,9 @@
    "sha256": "3abd2869472f63dc11d8092604874fda54d18ee72ff6e2a5914d9dcb784f2ed8",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/vanilla/%D9%86%D8%A7%D9%8A%D9%84%20%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%89%20%D9%81%D8%A7%D9%86%D9%8A%D9%84%D8%A7.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "muslim",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-afe686ebe930-4e902c65",
@@ -4497,7 +5081,9 @@
    "sha256": "4e902c6516e3ac30d30f893226910fe4abdb254fa04cc48e78755f79f22e7e64",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/vanilla/%D9%86%D8%A7%D9%8A%D9%84%20%D9%85%D8%B3%D9%8A%D8%AD%D9%89%20%D9%81%D8%A7%D9%86%D9%8A%D9%84%D8%A7.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "religion": "christian",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-f5de5edb8216-85d2102b",
@@ -4515,7 +5101,12 @@
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/ch-qmax-farag-v1v2-nilesat-ar-20-12-2026.sdx",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
    "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
-   "satelliteId": "s-x"
+   "satelliteId": "s-x",
+   "languages": [
+    "ar"
+   ],
+   "satelliteHint": "nilesat",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-c55e542a237f-84e5a847",
@@ -4534,7 +5125,9 @@
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/ch-qmax-gx6605-nilesat-original-20-12-2026.sdx",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
    "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
-   "satelliteId": "s-x"
+   "satelliteId": "s-x",
+   "satelliteHint": "nilesat",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-fc5ef023e91d-2da143d8",
@@ -4553,7 +5146,9 @@
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/ch-qmax-gx6605-nilesat-new-20-12-2026.sdx",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
    "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
-   "satelliteId": "s-x"
+   "satelliteId": "s-x",
+   "satelliteHint": "nilesat",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-8e943828cd85-bcd8c1cb",
@@ -4571,7 +5166,9 @@
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/ch-gx-v1-h3-h7-starsat2000-nilesat-20-12-2026.sdx",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
    "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
-   "satelliteId": "s-x"
+   "satelliteId": "s-x",
+   "satelliteHint": "nilesat",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-3821c15e271c-e4692198",
@@ -4589,7 +5186,12 @@
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/qmax-salik-211-nilesat-ar.sdx",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
    "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
-   "satelliteId": "s-x"
+   "satelliteId": "s-x",
+   "languages": [
+    "ar"
+   ],
+   "satelliteHint": "nilesat",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-d77b29081f91-d38dabc1",
@@ -4606,7 +5208,12 @@
    "sha256": "d38dabc182269165e77c7350ea937b0b11470368fa24a9cf6e933cc49b096876",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/other/qmax-salik-211-motor-ar.sdx",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "dish": "motor",
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-7b33e72d7764-e64794c3",
@@ -4625,7 +5232,11 @@
    "sha256": "e64794c30a70cb96cdecd93c60dc1a702e06347f3eb92033c4b89495d3e86a05",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%D8%AF%D8%A7%D9%83%D9%8A%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-26%29.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-91c2297df643-484c62e7",
@@ -4664,7 +5275,11 @@
    "sha256": "5d0091c7df9692bf6110d50576046ed39197456ce315c2ee0a9307978881c6eb",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D9%81%D8%A7%D9%86%D9%8A%D9%84%D8%A7%2090%25%201506C%201512%20HSP%20V1%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-26%29.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-1dc5d55c018a-b560d5d6",
@@ -4703,7 +5318,11 @@
    "sha256": "66a5846b367639f27b6ae3a49153ec301958fbd3c3041c591ccd34fca5c7fa1f",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D9%81%D8%A7%D9%86%D9%8A%D9%84%D8%A7%20HSP%20V2%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-26%29.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-060f8550e34c-1d9d4d61",
@@ -4741,7 +5360,11 @@
    "sha256": "458b497e7b2a39f274d0c0ca1f83d1145c9c82264024308942f58338e706c61a",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%D8%AF%D8%A7%D9%83%D9%8A%20%D9%83%D9%88%D9%85%D8%A8%D9%88%208%20%D9%85%D9%8A%D8%AC%D8%A7%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-26%29.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-5e19b1c2ebc6-27b31261",
@@ -4779,7 +5402,11 @@
    "sha256": "56b10ce5991d64c711151ae981224260557653cf8183f9ca2bccfe1015be99cd",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%D8%AF%D8%A7%D9%83%D9%8A%20%D9%83%D9%88%D9%85%D8%A8%D9%88%204%20%D9%85%D9%8A%D8%AC%D8%A7%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-26%29.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-62bec6ca2f78-64a39a5f",
@@ -4817,7 +5444,11 @@
    "sha256": "2435f5ff98467454e3f9b5fe4598a3b171f8a9c3eb16031855580bae645ac421",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%D9%82%D9%84%D8%A8%20%D8%A7%D9%84%D9%84%D8%BA%D8%A9%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-26%29.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-f9f8b23f8fc1-f9acc15f",
@@ -4856,7 +5487,11 @@
    "sha256": "ad07d681c788d706d220de1ed90b29415329828da52a496ad275bd5a3356ec91",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/NHE%20MINI%20HD-222%20%D9%85%D8%B9%D8%A7%D9%84%D8%AC%20%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%201506HV%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-26%29.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-8feea8aef9dd-b9bca11d",
@@ -4895,7 +5530,11 @@
    "sha256": "71dc24f3bc2b70a3885d0e9d4bc9369992092ed6b784bde608a6964ff1a9fb5f",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%201NET_1TN_LED_128%20%D9%88%20LED_256%20%D9%88%D8%A7%D9%84%D8%A3%D8%B4%D8%A8%D8%A7%D9%87%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-26%29.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-7acbb1a37fb7-42adfc6d",
@@ -4934,7 +5573,11 @@
    "sha256": "56e9f095aad1bd9a522830ef64ba71be0058c90ddc948b1c12a0db8e2f612abd",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%D9%85%D8%A7%D9%84%D8%AA%D9%8A%20%D8%B3%D8%AA%D8%B1%D9%8A%D9%85%20Multistream%20DK_V3%20%D9%85%D8%B9%D8%A7%D9%84%D8%AC%202517D%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-26%29.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-3d3f11858bf8-79c8d9b7",
@@ -4974,7 +5617,11 @@
    "sha256": "3c50ce26a2e099d6f4d8644d361b5493202c5032b342d408dc0de468e386d2df",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%D8%AC%D9%88%D9%84%D8%AF%20SPHE%201506G%20%D8%A7%D9%84%D9%85%D9%86%D9%8A%D9%88%20%D8%A7%D9%84%D8%B0%D9%87%D8%A8%D9%8A%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-26%29.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-45a3500ed4b1-7380528a",
@@ -5013,7 +5660,11 @@
    "sha256": "e46c30e234b86da3c47d96f3fa4939961949d5d060d8c4ee9023d7615ee91b8c",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%201NET_1TH_LED1_64%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-26%29.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-4811efa3f087-da98338c",
@@ -5051,7 +5702,11 @@
    "sha256": "18abca80b9634e0b008c54c544bc55d6495973f813514fda0c0de0bb769d7854",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D8%A8%D8%A7%D9%88%D8%B1%20%D8%B3%D8%AA%D8%A7%D8%B1%20999%20%D9%88%D8%A3%D9%88%D9%85%D9%8A%D8%AC%D8%A7%20%D9%83%D9%84%D8%A7%D8%B3%D9%8A%D9%83%2014%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-26%29.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-66ac056d6557-5dd68b71",
@@ -5090,7 +5745,11 @@
    "sha256": "f96588d69f821f32006b4d4da9d449475d0d34440cbe453e7ad85d1e507702c0",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D8%B5%D9%86%20%D8%A8%D9%84%D8%B5%20%D9%85%D8%A7%D9%84%D8%AA%D9%8A%20%D8%B3%D8%AA%D8%B1%D9%8A%D9%85%20Multistream%20DK_V2%20%D9%85%D8%B9%D8%A7%D9%84%D8%AC%202517D%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-26%29.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-ae4d3cda59ca-94671a15",
@@ -5130,7 +5789,11 @@
    "sha256": "7532c7258a56bde98397b74122aaf493a3a959df6dda715ed924f90c94716cff",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D9%83%D9%88%D9%85%D8%A8%D9%88%20%D9%81%D8%A7%D9%86%D9%8A%D9%84%D8%A7%202517%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-26%29.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-96b48f79aeba-44bb1dcf",
@@ -5169,7 +5832,11 @@
    "sha256": "57407cbded0e49b89e296c14a121271a13339b7793ad7aaed7f57bf9059f13d6",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/INFINITY%20SAT%209988%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-26%29.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-57acc971993a-31c5ad56",
@@ -5207,7 +5874,11 @@
    "sha256": "d70e6015fbca34082b746405755411bb8a928777cc601cf487d60cad95857cda",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D9%81%D8%A7%D9%86%D9%8A%D9%84%D8%A7%20HSP%20V3%20JD%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-26%29.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-e3d66a93fcfb-83359884",
@@ -5245,7 +5916,11 @@
    "sha256": "a372fa3d5c53153a2ef84da43c4127c8974dc932e959db0f0724c9a255810b79",
    "downloadUrl": "https://raw.githubusercontent.com/Abdelrahman1144/sunplus-channel-files/main/hub/%D9%81%D8%A7%D9%86%D9%8A%D9%84%D8%A7%20HSP%20V3%20EG%20-%20%D8%B9%D8%B1%D8%A8%D9%8A%20%282026-12-26%29.bin",
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
-   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
+   "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر.",
+   "languages": [
+    "ar"
+   ],
+   "metaSource": "file name / published description"
   },
   {
    "uid": "f-e2886b8ddc5c-0680acfd",
@@ -5266,5 +5941,6 @@
    "sourceDocumentation": "مكتبة sunplus-channel-files: https://github.com/Abdelrahman1144/sunplus-channel-files (index.json)",
    "licenseNote": "منشور للتحميل المجاني من المصدر مع ذكر المصدر."
   }
- ]
+ ],
+ "note": "لكل ملف: نوع الطبق واللغة والديانة والمفضلات مأخوذة من اسم الملف/وصفه المنشور فقط. القنوات الجديدة ولوجوهات القنوات مش مذكورة في المصدر، فالحقل فاضي وبيتعرض «غير مذكور»."
 }
