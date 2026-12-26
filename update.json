@@ -1,8 +1,8 @@
 {
- "versionCode": 2,
- "versionName": "1.0.1",
- "size": 439169,
- "sha256": "f86d6b5ca64028b6a6a2db72b4a6bffdd6a3ccd3b5a640d732dba690ba3510cf",
- "apkUrl": "https://drive.usercontent.google.com/download?id=1UcUOkaIrz-b70-ipX78C4i3wTQy8-pu3&export=download&confirm=t",
- "notes": "التحديث من جوه التطبيق: بانر نسخة جديدة، تنزيل وتثبيت، وفحص بصمة SHA-256. والكتالوج بقى بيقرأ من رابط ثابت."
+ "versionCode": 3,
+ "versionName": "1.1.0",
+ "size": 9217831,
+ "sha256": "d4b897fe438048669729b46cd06aee33c0a36928ade0581e66dbaf96df0520da",
+ "apkUrl": "https://drive.usercontent.google.com/download?id=1fULbgC8h9aFmqgpE6tIFfIO-6UCN2kuP&export=download&confirm=t",
+ "notes": "الجديد في 1.1.0: تصوير شاشة الرسيفر وقراءة بياناتها على التليفون نفسه بدون إنترنت، وترشيح أقرب الموديلات في الكتالوج مع سبب كل ترشيح، وصفحة «أجهزتي» لحفظ الجهاز واستخدامه في المقارنة، وحالة توافق جديدة «متوافق بشروط» لما الموديل والمعالج يتطابقوا ونسخة السوفت مختلفة. التطبيق مش بيخترع أي قيمة مش مقروءة من الصورة."
 }
