@@ -299,9 +299,312 @@
   {
    "id": "s-x",
    "name": "نايل سات"
+  },
+  {
+   "id": "s-nilesat-7w",
+   "name": "نايل سات 7W",
+   "position": "7W"
   }
  ],
- "frequencies": [],
+ "frequencies": [
+  {
+   "id": "f-nilesat-01",
+   "satelliteId": "s-nilesat-7w",
+   "frequency": "11747",
+   "polarization": "V",
+   "symbolRate": "27500 5/6",
+   "updatedAt": "2026-12-26",
+   "notes": "عدد القنوات على التردد: 17 — المصدر: nilesat.org/channels"
+  },
+  {
+   "id": "f-nilesat-02",
+   "satelliteId": "s-nilesat-7w",
+   "frequency": "11785",
+   "polarization": "V",
+   "symbolRate": "27500 5/6",
+   "updatedAt": "2026-12-26",
+   "notes": "عدد القنوات على التردد: 19 — المصدر: nilesat.org/channels"
+  },
+  {
+   "id": "f-nilesat-03",
+   "satelliteId": "s-nilesat-7w",
+   "frequency": "11804",
+   "polarization": "H",
+   "symbolRate": "30000 3/4",
+   "updatedAt": "2026-12-26",
+   "notes": "عدد القنوات على التردد: 6 — المصدر: nilesat.org/channels"
+  },
+  {
+   "id": "f-nilesat-04",
+   "satelliteId": "s-nilesat-7w",
+   "frequency": "11823",
+   "polarization": "V",
+   "symbolRate": "27500 5/6",
+   "updatedAt": "2026-12-26",
+   "notes": "عدد القنوات على التردد: 25 — المصدر: nilesat.org/channels"
+  },
+  {
+   "id": "f-nilesat-05",
+   "satelliteId": "s-nilesat-7w",
+   "frequency": "11862",
+   "polarization": "V",
+   "symbolRate": "27500 5/6",
+   "updatedAt": "2026-12-26",
+   "notes": "عدد القنوات على التردد: 9 — المصدر: nilesat.org/channels"
+  },
+  {
+   "id": "f-nilesat-06",
+   "satelliteId": "s-nilesat-7w",
+   "frequency": "11900",
+   "polarization": "V",
+   "symbolRate": "27500 5/6",
+   "updatedAt": "2026-12-26",
+   "notes": "عدد القنوات على التردد: 20 — المصدر: nilesat.org/channels"
+  },
+  {
+   "id": "f-nilesat-07",
+   "satelliteId": "s-nilesat-7w",
+   "frequency": "11938",
+   "polarization": "V",
+   "symbolRate": "27500 5/6",
+   "updatedAt": "2026-12-26",
+   "notes": "عدد القنوات على التردد: 21 — المصدر: nilesat.org/channels"
+  },
+  {
+   "id": "f-nilesat-08",
+   "satelliteId": "s-nilesat-7w",
+   "frequency": "11977",
+   "polarization": "V",
+   "symbolRate": "27500 5/6",
+   "updatedAt": "2026-12-26",
+   "notes": "عدد القنوات على التردد: 6 — المصدر: nilesat.org/channels"
+  },
+  {
+   "id": "f-nilesat-09",
+   "satelliteId": "s-nilesat-7w",
+   "frequency": "12015",
+   "polarization": "V",
+   "symbolRate": "27500 5/6",
+   "updatedAt": "2026-12-26",
+   "notes": "عدد القنوات على التردد: 14 — المصدر: nilesat.org/channels"
+  },
+  {
+   "id": "f-nilesat-10",
+   "satelliteId": "s-nilesat-7w",
+   "frequency": "12054",
+   "polarization": "V",
+   "symbolRate": "27500 5/6",
+   "updatedAt": "2026-12-26",
+   "notes": "عدد القنوات على التردد: 20 — المصدر: nilesat.org/channels"
+  },
+  {
+   "id": "f-nilesat-11",
+   "satelliteId": "s-nilesat-7w",
+   "frequency": "12092",
+   "polarization": "V",
+   "symbolRate": "27500 5/6",
+   "updatedAt": "2026-12-26",
+   "notes": "عدد القنوات على التردد: 16 — المصدر: nilesat.org/channels"
+  },
+  {
+   "id": "f-nilesat-12",
+   "satelliteId": "s-nilesat-7w",
+   "frequency": "12130",
+   "polarization": "V",
+   "symbolRate": "27500 3/4",
+   "updatedAt": "2026-12-26",
+   "notes": "عدد القنوات على التردد: 11 — المصدر: nilesat.org/channels"
+  },
+  {
+   "id": "f-nilesat-13",
+   "satelliteId": "s-nilesat-7w",
+   "frequency": "12207",
+   "polarization": "V",
+   "symbolRate": "27500 5/6",
+   "updatedAt": "2026-12-26",
+   "notes": "عدد القنوات على التردد: 17 — المصدر: nilesat.org/channels"
+  },
+  {
+   "id": "f-nilesat-14",
+   "satelliteId": "s-nilesat-7w",
+   "frequency": "12284",
+   "polarization": "V",
+   "symbolRate": "27500 5/6",
+   "updatedAt": "2026-12-26",
+   "notes": "عدد القنوات على التردد: 23 — المصدر: nilesat.org/channels"
+  },
+  {
+   "id": "f-nilesat-15",
+   "satelliteId": "s-nilesat-7w",
+   "frequency": "11727",
+   "polarization": "H",
+   "symbolRate": "30000 3/4",
+   "updatedAt": "2026-12-26",
+   "notes": "عدد القنوات على التردد: 1 — المصدر: nilesat.org/channels"
+  },
+  {
+   "id": "f-nilesat-16",
+   "satelliteId": "s-nilesat-7w",
+   "frequency": "11766",
+   "polarization": "H",
+   "symbolRate": "27500 5/6",
+   "updatedAt": "2026-12-26",
+   "notes": "عدد القنوات على التردد: 39 — المصدر: nilesat.org/channels"
+  },
+  {
+   "id": "f-nilesat-17",
+   "satelliteId": "s-nilesat-7w",
+   "frequency": "11842",
+   "polarization": "H",
+   "symbolRate": "27500 5/6",
+   "updatedAt": "2026-12-26",
+   "notes": "عدد القنوات على التردد: 33 — المصدر: nilesat.org/channels"
+  },
+  {
+   "id": "f-nilesat-18",
+   "satelliteId": "s-nilesat-7w",
+   "frequency": "11881",
+   "polarization": "H",
+   "symbolRate": "30000 3/4",
+   "updatedAt": "2026-12-26",
+   "notes": "عدد القنوات على التردد: 1 — المصدر: nilesat.org/channels"
+  },
+  {
+   "id": "f-nilesat-19",
+   "satelliteId": "s-nilesat-7w",
+   "frequency": "11919",
+   "polarization": "H",
+   "symbolRate": "27500 3/4",
+   "updatedAt": "2026-12-26",
+   "notes": "عدد القنوات على التردد: 4 — المصدر: nilesat.org/channels"
+  },
+  {
+   "id": "f-nilesat-20",
+   "satelliteId": "s-nilesat-7w",
+   "frequency": "11957",
+   "polarization": "H",
+   "symbolRate": "27500 5/6",
+   "updatedAt": "2026-12-26",
+   "notes": "عدد القنوات على التردد: 30 — المصدر: nilesat.org/channels"
+  },
+  {
+   "id": "f-nilesat-21",
+   "satelliteId": "s-nilesat-7w",
+   "frequency": "11996",
+   "polarization": "H",
+   "symbolRate": "30000 3/4",
+   "updatedAt": "2026-12-26",
+   "notes": "عدد القنوات على التردد: 1 — المصدر: nilesat.org/channels"
+  },
+  {
+   "id": "f-nilesat-22",
+   "satelliteId": "s-nilesat-7w",
+   "frequency": "12035",
+   "polarization": "H",
+   "symbolRate": "27500 5/6",
+   "updatedAt": "2026-12-26",
+   "notes": "عدد القنوات على التردد: 14 — المصدر: nilesat.org/channels"
+  },
+  {
+   "id": "f-nilesat-23",
+   "satelliteId": "s-nilesat-7w",
+   "frequency": "12072",
+   "polarization": "H",
+   "symbolRate": "30000 3/4",
+   "updatedAt": "2026-12-26",
+   "notes": "عدد القنوات على التردد: 1 — المصدر: nilesat.org/channels"
+  },
+  {
+   "id": "f-nilesat-24",
+   "satelliteId": "s-nilesat-7w",
+   "frequency": "12149",
+   "polarization": "H",
+   "symbolRate": "27500 3/4",
+   "updatedAt": "2026-12-26",
+   "notes": "عدد القنوات على التردد: 22 — المصدر: nilesat.org/channels"
+  },
+  {
+   "id": "f-nilesat-25",
+   "satelliteId": "s-nilesat-7w",
+   "frequency": "12226",
+   "polarization": "H",
+   "symbolRate": "27500 5/6",
+   "updatedAt": "2026-12-26",
+   "notes": "عدد القنوات على التردد: 12 — المصدر: nilesat.org/channels"
+  },
+  {
+   "id": "f-nilesat-26",
+   "satelliteId": "s-nilesat-7w",
+   "frequency": "12303",
+   "polarization": "H",
+   "symbolRate": "27500 5/6",
+   "updatedAt": "2026-12-26",
+   "notes": "عدد القنوات على التردد: 8 — المصدر: nilesat.org/channels"
+  },
+  {
+   "id": "f-nilesat-27",
+   "satelliteId": "s-nilesat-7w",
+   "frequency": "11013",
+   "polarization": "V",
+   "symbolRate": "27500 5/6",
+   "updatedAt": "2026-12-26",
+   "notes": "عدد القنوات على التردد: 11 — المصدر: nilesat.org/channels"
+  },
+  {
+   "id": "f-nilesat-28",
+   "satelliteId": "s-nilesat-7w",
+   "frequency": "11137",
+   "polarization": "V",
+   "symbolRate": "27500 3/4",
+   "updatedAt": "2026-12-26",
+   "notes": "عدد القنوات على التردد: 28 — المصدر: nilesat.org/channels"
+  },
+  {
+   "id": "f-nilesat-29",
+   "satelliteId": "s-nilesat-7w",
+   "frequency": "11178",
+   "polarization": "V",
+   "symbolRate": "27500 5/6",
+   "updatedAt": "2026-12-26",
+   "notes": "عدد القنوات على التردد: 20 — المصدر: nilesat.org/channels"
+  },
+  {
+   "id": "f-nilesat-30",
+   "satelliteId": "s-nilesat-7w",
+   "frequency": "12729",
+   "polarization": "V",
+   "symbolRate": "27500 5/6",
+   "updatedAt": "2026-12-26",
+   "notes": "عدد القنوات على التردد: 20 — المصدر: nilesat.org/channels"
+  },
+  {
+   "id": "f-nilesat-31",
+   "satelliteId": "s-nilesat-7w",
+   "frequency": "12562",
+   "polarization": "H",
+   "symbolRate": "27500 5/6",
+   "updatedAt": "2026-12-26",
+   "notes": "عدد القنوات على التردد: 10 — المصدر: nilesat.org/channels"
+  },
+  {
+   "id": "f-nilesat-32",
+   "satelliteId": "s-nilesat-7w",
+   "frequency": "12729",
+   "polarization": "H",
+   "symbolRate": "27500 2/3",
+   "updatedAt": "2026-12-26",
+   "notes": "عدد القنوات على التردد: 3 — المصدر: nilesat.org/channels"
+  },
+  {
+   "id": "f-nilesat-33",
+   "satelliteId": "s-nilesat-7w",
+   "frequency": "12111",
+   "polarization": "H",
+   "symbolRate": "30000 3/4",
+   "updatedAt": "2026-12-26",
+   "notes": "عدد القنوات على التردد: 19 — المصدر: nilesat.org/channels"
+  }
+ ],
  "compatibility": [],
  "files": [
   {
